@@ -18,4 +18,5 @@ Lorsque vous faites un commit, veuillez suivre le format de message suivant : "[
 ## Workflow général
 Voir le petit diagramme ci-joint. Vous verez que dans le diagramme j'ai dessiné un merge de _develop_ vers _master_, c'est ce qu'on ferait à terme pour déployer une version stable du projet (master) tout en continuant à pouvoir le faire évoluer sur la branche _develop_.
 
-![git basic workflow](https://github.com/mattheri/academoney/assets/89399199/618547a1-0f13-482b-90f0-fe43b0d1f2c1)
+
+![git basic workflow](https://github.com/mattheri/academoney/assets/89399199/2741170c-ffe6-458c-b879-c9eeaa4b88e2)
