@@ -1,5 +1,5 @@
-Inscription 
-Accueil 
+Inscription
+Accueil
 --- Calendrier de paiements
 --- Budget
 --- Outils financiers
