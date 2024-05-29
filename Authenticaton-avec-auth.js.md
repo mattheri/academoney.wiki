@@ -5,6 +5,6 @@ Dans terminal: `npx auth secret`
 
 AUTH_SECRET: <code retourné par npx auth secret>
 
-`AUTH_SECRET=<<code retourné par **npx auth secre**>>
+`AUTH_SECRET=<<code retourné par **npx auth secret**>>  
 API_URL=https://money-pie.fly.dev/api/v1
 `
